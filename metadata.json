@@ -1,0 +1,6 @@
+{
+  "name": "Remix: Gemini Voice Studio",
+  "description": "A professional-grade text-to-speech studio powered by Gemini 3.1 Flash TTS, featuring multiple voice profiles and high-fidelity audio generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
